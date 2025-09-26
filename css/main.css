@@ -1,0 +1,156 @@
+nav * {
+  color: white !important;
+  font-weight: bold;
+}
+.intro-sec {
+  background: url("../assets/images/first.png") no-repeat center center/cover;
+  position: relative;
+}
+body,
+html {
+  margin: 0;
+  height: 1000px;
+}
+.hero-section {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding-block-end: 120px;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  margin-block-start: 237px;
+  padding-inline: 125px;
+}
+@media (max-width: 992px) {
+  .hero-content {
+    padding-inline: 0;
+  }
+}
+.search-box {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+.btn-primary {
+  background-color: #5a3efc;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #4a2ed1;
+}
+.down-arrow {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 30px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.card-images-custom img {
+  width: 330px;
+  height: 441px;
+  object-fit: cover;
+}
+
+.custom-third-section img {
+  height: 600px;
+  object-fit: cover;
+}
+.custom-third-img img {
+  height: 670px;
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  color: #2c4a85; /* Dark blue color for the icons */
+  margin-bottom: 1rem;
+}
+.feature-item {
+  text-align: start;
+  display: flex;
+  column-gap: 15px;
+}
+
+/* The dark background color matching the image */
+.dark-section {
+  background-color: #171d2b;
+  color: #fff;
+}
+/* Custom styles for the accordion to match the clean design */
+.accordion-item {
+  border: none;
+  background-color: transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Light separator */
+}
+.accordion-button {
+  background-color: transparent;
+  color: #fff;
+  font-weight: 600;
+  padding: 1.5rem 1.25rem;
+}
+.accordion-button:not(.collapsed) {
+  color: #fff;
+  background-color: transparent;
+  box-shadow: none;
+}
+.accordion-button::after {
+  filter: invert(1); /* Invert the arrow color for visibility */
+}
+.accordion-body {
+  color: rgba(255, 255, 255, 0.75);
+  padding-top: 0;
+  padding-bottom: 1.5rem;
+}
+/* Styling for the green accent border on the active accordion item */
+.accordion-active-border {
+  border-left: 4px solid #4ade80; /* Tailwind green-400 */
+  padding-left: 20px;
+  margin-left: -20px; /* Align border with the accordion item */
+}
+
+/* Checkmark icon styling */
+.feature-check {
+  color: #4ade80; /* Green checkmark */
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0; /* Prevents shrinking in flex layout */
+  margin-right: 0.75rem;
+}
+
+/* Custom style for the subtle hover/active state on the link-style items */
+.faq-item-link {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: color 0.2s ease;
+}
+.faq-item-link:hover {
+  color: #4ade80; /* Subtle green hover */
+}
+
+/* Override Bootstrap's focus ring */
+.accordion-button:focus {
+  box-shadow: none !important;
+}

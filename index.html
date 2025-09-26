@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coworking Figma Design</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="./assets/bootstrap/css/bootstrap.min.css" />
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <!-- Bootstrap JS -->
+    <script defer src="./assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Main JS -->
+    <script defer src="./scripts/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <section class="intro-sec">
+        <div class="overlay"></div>
+        <div class="container">
+          <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+              <a class="navbar-brand" href="#">Brainwave.io</a>
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <span class="navbar-toggler-icon bg-white"></span>
+              </button>
+              <div
+                class="collapse navbar-collapse justify-content-end"
+                id="navbarNav"
+              >
+                <ul class="navbar-nav gap-5">
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#"
+                      >Home</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Pages</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Support</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+          <!-- Hero Section -->
+          <section class="hero-section">
+            <div class="container hero-content">
+              <h6 class="text-uppercase text-success">
+                Shared space in your town
+              </h6>
+              <h1 class="fw-bold display-5">
+                Rent desk space in a<br />shared office environment
+              </h1>
+
+              <!-- Search Box -->
+              <div class="search-box mt-4">
+                <form class="row g-2">
+                  <div class="col-md-4">
+                    <select class="form-select">
+                      <option selected>Select Location</option>
+                      <option>Cairo</option>
+                      <option>Alexandria</option>
+                      <option>Giza</option>
+                    </select>
+                  </div>
+                  <div class="col-md-4">
+                    <input type="date" class="form-control" />
+                  </div>
+                  <div class="col-md-4">
+                    <button class="btn btn-primary w-100">Search Place</button>
+                  </div>
+                </form>
+              </div>
+
+              <!-- Virtual Tour -->
+              <div class="mt-4">
+                <a href="#" class="text-white text-decoration-none">
+                  <i class="bi bi-play-circle"></i> Take virtual tour of our
+                  spaces
+                </a>
+              </div>
+            </div>
+
+            <!-- Down Arrow -->
+            <div class="down-arrow">
+              <i class="bi bi-chevron-down"></i>
+            </div>
+          </section>
+        </div>
+      </section>
+    </header>
+    <main>
+      <!-- Stats Section -->
+      <section class="py-5 bg-light">
+        <div class="container">
+          <div class="row text-center">
+            <!-- Stat 1 -->
+            <div class="col-md-4 mb-4">
+              <h2 class="fw-bold">06</h2>
+              <p class="text-muted mb-0">
+                Offices are available on <br />
+                different countries
+              </p>
+            </div>
+
+            <!-- Stat 2 -->
+            <div class="col-md-4 mb-4">
+              <h2 class="fw-bold">238</h2>
+              <p class="text-muted mb-0">
+                Seats are available right now <br />
+                with dedicated support
+              </p>
+            </div>
+
+            <!-- Stat 3 -->
+            <div class="col-md-4 mb-4">
+              <h2 class="fw-bold">1,395</h2>
+              <p class="text-muted mb-0">
+                People are using our co-work <br />
+                spaces right now
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Popular Locations Section -->
+      <section class="py-5">
+        <div class="container text-center">
+          <!-- Section Title -->
+          <h2 class="fw-bold">Popular locations</h2>
+          <p class="text-muted mb-5">
+            With lots of unique blocks, you can easily build a page <br />
+            easily without any coding.
+          </p>
+
+          <div class="row justify-content-center card-images-custom">
+            <!-- Location 1 -->
+            <div class="col-md-4 mb-4">
+              <div class="card border-0 shadow-sm align-items-center">
+                <img src="./assets/images/second-1.png" alt="Beauview" />
+                <div class="card-body">
+                  <h5 class="fw-bold">Beauview</h5>
+                  <p class="text-muted mb-0">37 seats</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Location 2 -->
+            <div class="col-md-4 mb-4">
+              <div class="card border-0 shadow-sm align-items-center">
+                <img src="./assets/images/second-2.png" alt="Haleyborough" />
+                <div class="card-body">
+                  <h5 class="fw-bold">Haleyborough</h5>
+                  <p class="text-muted mb-0">12 seats</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Location 3 -->
+            <div class="col-md-4 mb-4">
+              <div class="card border-0 shadow-sm align-items-center">
+                <img src="./assets/images/second-3.png" alt="Jeromyshire" />
+                <div class="card-body">
+                  <h5 class="fw-bold">Jeromyshire</h5>
+                  <p class="text-muted mb-0">28 seats</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="py-5 custom-third-section"
+        style="padding-top: 8rem; padding-bottom: 8rem"
+      >
+        <div class="container">
+          <div class="row row-cols-1 row-cols-md-2 align-items-start gy-5">
+            <div class="col order-1 order-md-2 custom-third-img">
+              <!-- Image 2: Group at Table (Staggered to the top-right position) -->
+              <div class="position-relative">
+                <img
+                  class="img-fluid rounded-4 shadow-custom w-100 img-height-sm img-height-lg stagger-up"
+                  src="./assets/images/third-2.png"
+                  alt="A group of talented people collaborating at a large table."
+                />
+              </div>
+            </div>
+
+            <!--
+                    LEFT COLUMN: Text Content and Image 1 (Staggered Low)
+                    - order-2 ensures this column appears second on mobile.
+                -->
+            <div class="col order-2 order-md-1">
+              <!-- Text Block -->
+              <div class="mb-4 mb-md-5">
+                <h2 class="display-4 fw-bolder text-dark lh-sm mb-3">
+                  Work around very talented people.
+                </h2>
+                <p class="lead text-secondary">
+                  With lots of unique blocks, you can easily build a page easily
+                  without any coding.
+                </p>
+              </div>
+
+              <!-- Image 1: Man with Laptop (Staggered to the bottom-left position) -->
+              <div class="position-relative">
+                <img
+                  class="img-fluid rounded-4 shadow-custom w-100 img-height-sm stagger-down"
+                  src="./assets/images/third-1.png"
+                  alt="A talented person working on a laptop in a cafe."
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5" style="padding-top: 5rem; padding-bottom: 5rem">
+        <div class="container px-4 px-lg-5">
+          <!--
+                Row creates the grid container
+                - text-center aligns content in the middle horizontally.
+            -->
+          <div class="row text-center">
+            <!-- Feature 1: Dedicated Desk -->
+            <div class="col-md-4 mb-5">
+              <div class="feature-item">
+                <!-- Dedicated Desk Icon (SVG) -->
+                <div>
+                  <img
+                    src="./assets/images/desk-drawer.svg"
+                    class="feature-icon mx-auto"
+                  />
+                </div>
+                <div>
+                  <h3 class="h5 fw-bold text-dark mb-4">Dedicated Desk</h3>
+                  <p class="text-secondary mb-0">
+                    With lots of unique blocks, you can easily build a page
+                    without coding. Build your next landing page.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature 2: High Speed Internet -->
+            <div class="col-md-4 mb-5">
+              <div class="feature-item">
+                <!-- High Speed Internet Icon (SVG for Wi-Fi) -->
+                <div>
+                  <img
+                    src="./assets/images/mug.svg"
+                    class="feature-icon mx-auto"
+                  />
+                </div>
+                <div>
+                  <h3 class="h5 fw-bold text-dark mb-4">High Speed Internet</h3>
+                  <p class="text-secondary mb-0">
+                    With lots of unique blocks, you can easily build a page
+                    without coding. Build your next landing page.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature 3: Unlimited Coffee -->
+            <div class="col-md-4 mb-5">
+              <div class="feature-item">
+                <!-- Unlimited Coffee Icon (SVG for Coffee Mug) -->
+                <div>
+                  <img
+                    src="./assets/images/wifi.svg"
+                    class="feature-icon mx-auto"
+                  />
+                </div>
+                <div>
+                  <h3 class="h5 fw-bold text-dark mb-4">Unlimited Coffee</h3>
+                  <p class="text-secondary mb-0">
+                    With lots of unique blocks, you can easily build a page
+                    without coding. Build your next landing page.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-dark text-white" style="padding: 6rem 0">
+        <div class="container px-4 px-lg-5">
+          <!--
+                Main Grid Layout (Bootstrap Row/Col)
+                - row-cols-1 on mobile, row-cols-md-2 on medium screens.
+                - gx-5 adds horizontal gutter.
+            -->
+          <div class="row row-cols-1 row-cols-md-2 gx-5">
+            <!-- LEFT COLUMN: Heading and Feature List -->
+            <div class="col mb-5 mb-md-0">
+              <h2 class="display-5 fw-bolder mb-4">
+                We are always here for your backup.
+              </h2>
+              <!-- Text opacity utility used for the subtitle -->
+              <p class="lead mb-5 text-light opacity-75">
+                We share common trends and strategies for creating &amp;
+                improving your rental income.
+              </p>
+
+              <!-- Feature 1 -->
+              <div class="d-flex align-items-start mb-4">
+                <img
+                  src="./assets/images/Icon.svg"
+                  alt=""
+                  class="text-success me-3"
+                />
+                <div>
+                  <h4 class="h5 fw-bold text-white mb-1">
+                    Noise Free Locations
+                  </h4>
+                  <!-- Text opacity utility used for the description -->
+                  <p class="small mb-0 text-light opacity-50">
+                    With lots of unique blocks, you can easily build a page
+                    without coding.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Feature 2 -->
+              <div class="d-flex align-items-start">
+                <img
+                  src="./assets/images/Icon.svg"
+                  alt=""
+                  class="text-success me-3"
+                />
+                <div>
+                  <h4 class="h5 fw-bold text-white mb-1">24/7 Hour Support</h4>
+                  <p class="small mb-0 text-light opacity-50">
+                    With lots of unique blocks, you can easily build a page
+                    without coding.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: Accordion (FAQ) -->
+            <div class="col">
+              <!-- NEW WRAPPER: Added rounded corners, shadow, white background, and green top border -->
+              <div
+                class="bg-white rounded-4 shadow border-top border-success border-5"
+              >
+                <!-- Using accordion-flush to remove outer borders and rounded corners -->
+                <div class="accordion accordion-flush" id="faqAccordion">
+                  <!-- Item 1: Open Item -->
+                  <!-- BACKGROUND: bg-white applied to the accordion-item, removed mb-3 -->
+                  <div
+                    class="accordion-item bg-white border-bottom border-secondary"
+                  >
+                    <h3 class="accordion-header" id="headingOne">
+                      <!-- Customized button styling: text-dark for black text, bg-white for background, padding adjusted -->
+                      <button
+                        class="accordion-button bg-white text-dark fw-bold py-4 px-4"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne"
+                        aria-expanded="true"
+                        aria-controls="collapseOne"
+                      >
+                        How to setup Shade Pro?
+                      </button>
+                    </h3>
+                    <div
+                      id="collapseOne"
+                      class="accordion-collapse collapse show"
+                      aria-labelledby="headingOne"
+                      data-bs-parent="#faqAccordion"
+                    >
+                      <!-- Padding adjusted, removed green left border (not in the final image) -->
+                      <div class="accordion-body px-4 pt-0 pb-4">
+                        <p class="mb-0 text-secondary">
+                          With lots of unique blocks, you can easily build a
+                          page with coding. Build your next landing page. Sed
+                          feugiat vitae turpis a porta. Integer ut cibe ryn.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Item 2: Closed Item -->
+                  <div
+                    class="accordion-item bg-white border-bottom border-secondary"
+                  >
+                    <h3 class="accordion-header" id="headingTwo">
+                      <!-- Customized button styling: text-dark for black text, bg-white for background, padding adjusted -->
+                      <button
+                        class="accordion-button collapsed bg-white text-dark fw-bold py-4 px-4"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo"
+                        aria-expanded="false"
+                        aria-controls="collapseTwo"
+                      >
+                        Can I Use Shade Pro for my clients?
+                      </button>
+                    </h3>
+                    <div
+                      id="collapseTwo"
+                      class="accordion-collapse collapse"
+                      aria-labelledby="headingTwo"
+                      data-bs-parent="#faqAccordion"
+                    >
+                      <div class="accordion-body px-4 pt-0 pb-4">
+                        <p class="mb-0 text-secondary">
+                          Yes, you can use Shade Pro licenses for client
+                          projects, provided you comply with the terms of
+                          service.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Item 3: Closed Item -->
+                  <div
+                    class="accordion-item bg-white border-bottom border-secondary"
+                  >
+                    <h3 class="accordion-header" id="headingThree">
+                      <button
+                        class="accordion-button collapsed bg-white text-dark fw-bold py-4 px-4"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree"
+                        aria-expanded="false"
+                        aria-controls="collapseThree"
+                      >
+                        How often do you release update?
+                      </button>
+                    </h3>
+                    <div
+                      id="collapseThree"
+                      class="accordion-collapse collapse"
+                      aria-labelledby="headingThree"
+                      data-bs-parent="#faqAccordion"
+                    >
+                      <div class="accordion-body px-4 pt-0 pb-4">
+                        <p class="mb-0 text-secondary">
+                          We typically release new features and fixes every
+                          month, with major updates semi-annually.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Item 4: Closed Item (Final item, remove bottom border) -->
+                  <div class="accordion-item bg-white">
+                    <h3 class="accordion-header" id="headingFour">
+                      <button
+                        class="accordion-button collapsed bg-white text-dark fw-bold py-4 px-4"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseFour"
+                        aria-expanded="false"
+                        aria-controls="collapseFour"
+                      >
+                        How can I access to old version?
+                      </button>
+                    </h3>
+                    <div
+                      id="collapseFour"
+                      class="accordion-collapse collapse"
+                      aria-labelledby="headingFour"
+                      data-bs-parent="#faqAccordion"
+                    >
+                      <div class="accordion-body px-4 pt-0 pb-4">
+                        <p class="mb-0 text-secondary">
+                          Older versions of the product are available in your
+                          account dashboard under 'Downloads'.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEW SECTION: Newsletter Subscription Form -->
+      <section class="py-5">
+        <div class="container px-4 px-lg-5">
+          <!-- Center Content: mx-auto and text-center -->
+          <!-- max-width: Used col-lg-6 to cap the width of the form for better design -->
+          <div class="row justify-content-center">
+            <div class="col-lg-8 col-md-10 col-sm-12 text-center">
+              <!-- Heading -->
+              <h2 class="display-5 fw-bolder mb-3 text-dark">
+                Get latest updates
+              </h2>
+
+              <!-- Subtitle -->
+              <p class="lead mb-5 text-secondary">
+                With lots of unique blocks, you can easily build a page without
+                coding. Build your next landing page.
+              </p>
+
+              <!-- Form -->
+              <form
+                class="row justify-content-center g-3 flex-column align-items-center"
+              >
+                <div class="col-sm-10 col-md-8 col-lg-6">
+                  <!-- Input Field (form-control for styling, rounded-pill for shape) -->
+                  <input
+                    type="email"
+                    class="form-control rounded-4 py-3 px-4"
+                    placeholder="Enter your email"
+                    aria-label="Enter your email"
+                  />
+                </div>
+                <div class="col-sm-10 col-md-8 col-lg-6">
+                  <!-- Button (btn-primary for color, rounded-4 for shape) -->
+                  <!-- Custom style to approximate the purple color -->
+                  <button
+                    type="submit"
+                    class="btn btn-primary rounded-4 fw-bold py-3 w-100"
+                  >
+                    Subscribe
+                  </button>
+                </div>
+              </form>
+
+              <!-- Legal Text -->
+              <p class="mt-4 small text-secondary">
+                We'll never share your details with third parties.<br />
+                View our
+                <a href="#" class="text-decoration-none text-secondary"
+                  >Privacy Policy</a
+                >
+                for more info.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- NEW SECTION: Footer -->
+    <footer style="background-color: #f7f7f7; padding-top: 5rem">
+      <div class="container px-4 px-lg-5">
+        <!-- Footer Links Row: 5 columns on desktop, stacking on mobile -->
+        <div class="row pb-5 g-4 g-md-5">
+          <!-- Column 1: Company -->
+          <div class="col-6 col-md-2">
+            <h5 class="fw-bold mb-3 text-dark">Company</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >About us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Contact us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Press</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Product -->
+          <div class="col-6 col-md-2">
+            <h5 class="fw-bold mb-3 text-dark">Product</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Features</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Pricing</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >News</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Help desk</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Support</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Services -->
+          <div class="col-6 col-md-2">
+            <h5 class="fw-bold mb-3 text-dark">Services</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Digital Marketing</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Content Writing</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >SEO for Business</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >UI Design</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Legal -->
+          <div class="col-6 col-md-2">
+            <h5 class="fw-bold mb-3 text-dark">Legal</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Terms &amp; Conditions</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-secondary text-decoration-none mb-2 d-block"
+                  >Return Policy</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 5: Contact Us -->
+          <div class="col-12 col-md-4">
+            <h5 class="fw-bold mb-3 text-dark">Contact us</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="mailto:mostafa.shaaban.shanab@gmail.com"
+                  class="text-primary text-decoration-none mb-2 d-block fw-bold"
+                  >mostafa.shaaban.shanab@gmail.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="tel:+201025693598"
+                  class="text-primary text-decoration-none mb-2 d-block fw-bold"
+                  >+201025693598</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- End Footer Links Row -->
+
+        <!-- Copyright and Social Icons Row -->
+        <div
+          class="d-flex flex-column flex-md-row justify-content-between align-items-center py-4 border-top border-secondary opacity-50"
+        >
+          <!-- Copyright Text -->
+          <p class="mb-3 mb-md-0 small text-secondary">
+            &copy; 2024 Copyright, All Right Reserved, Made by SHANAB
+            <span style="color: red">&#x2764;</span>
+          </p>
+
+          <!-- Social Icons (using inline SVGs for simplicity and styling) -->
+          <div>
+            <div class="d-none">
+              <a href="#" class="text-secondary me-3"
+                ><svg
+                  style="width: 1.25rem; height: 1.25rem"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="currentColor"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M5.026 15c6.038 0 9.341-5.003 9.341-9.336 0-.142 0-.284-.01-.426A6.685 6.685 0 0 0 16 3.542a6.623 6.623 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.303 3.303 0 0 1-.865.115 3.323 3.323 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"
+                  /></svg
+              ></a>
+              <a href="#" class="text-secondary me-3"
+                ><svg
+                  style="width: 1.25rem; height: 1.25rem"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="currentColor"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.33 6.75 7.955v-5.625H4.885V7.48h1.866V5.725c0-1.85 1.119-2.883 2.791-2.883.824 0 1.48.06 1.673.085v2.05h-1.21c-.99 0-1.222.472-1.222 1.14v1.545h2.464l-.32 2.53H9.79V16c3.823-.625 6.75-3.939 6.75-7.955z"
+                  /></svg
+              ></a>
+              <a href="#" class="text-secondary me-3"
+                ><svg
+                  style="width: 1.25rem; height: 1.25rem"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="currentColor"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zM4.755 14L2.9 14.001c-.16 0-.246-.017-.306-.051-.06-.034-.1-.08-.124-.136l-.04-.112a.66.66 0 0 1-.03-.178l-.004-.153V6h2.7v8h-.215zm10.75-8V2a.25.25 0 0 0-.25-.25H10.51a.25.25 0 0 0-.25.25V6h3.495zM4.755 4.5h-.005a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5zm7.245 9.5h-2.7V6h2.7v8zm-5.4-8h2.7V6h-2.7v6.002h2.7V8.002H6.6V12h2.7v1.998H6.6V14h3.755a.25.25 0 0 0 .25-.25v-2.75A.25.25 0 0 0 10.51 11h-2.7V8.002h2.7V6.002h-2.7V4.25a.25.25 0 0 0-.25-.25H5.005a.25.25 0 0 0-.25.25V6h-.005V4.25z"
+                  /></svg
+              ></a>
+              <a href="#" class="text-secondary"
+                ><svg
+                  style="width: 1.25rem; height: 1.25rem"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="currentColor"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.001V8.65L2.917 14h1.026zM5.385 4.976c.866 0 1.67-.091 2.502-.275V7.33H5.385V4.976zM11.66 4.976V7.33h-2.158V4.976h2.158zM4.943 3.5H11.66V4.976H4.943V3.5zm7.24 10.5h1.026L11.057 8.65V14h1.026zM7.89 8.65V14h1.027V8.65H7.89zM5.385 8.65H7.89V14H5.385V8.65zM9.512 7.33h2.158V8.65H9.512V7.33zM7.385 7.33V8.65H5.385V7.33H7.385z"
+                  /></svg
+              ></a>
+            </div>
+            <div>
+              <img src="./assets/images/Social.svg" alt="" />
+            </div>
+          </div>
+        </div>
+        <!-- End Copyright Row -->
+      </div>
+    </footer>
+  </body>
+</html>
